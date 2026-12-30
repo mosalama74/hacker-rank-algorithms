@@ -1,3 +1,5 @@
+# https://www.hackerrank.com/challenges/finding-the-percentage/problem
+
 n = int(input())
 students_marks = {}
 for _ in range(n):
